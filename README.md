@@ -7,7 +7,7 @@ Term2Inv is a tool for **nonlinear loop invariant inference** using **large lang
 
 ## Preparation
 
-For easier reproduction, the paper’s experimental environment is already configured in a **virtual machine** and uploaded to **Zenodo**. Please first download and launch the VM image from Zenodo, then follow the steps below inside the VM.
+For easier reproduction, the paper’s experimental environment is already configured in a **virtual machine** and uploaded to **[Zenodo](https://zenodo.org/records/18477610)**. Please first download and launch the VM image from Zenodo, then follow the steps below inside the VM.
 
 ---
 
